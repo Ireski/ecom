@@ -1,0 +1,424 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "HP Laptop",
+      "price": 450000,
+      "category": "Laptop",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800"
+    },
+    {
+      "id": 2,
+      "name": "iPhone 15",
+      "price": 850000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800"
+    },
+    {
+      "id": 3,
+      "name": "Samsung Galaxy Phone",
+      "price": 620000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800"
+    },
+    {
+      "id": 4,
+      "name": "Wireless Headphones",
+      "price": 75000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+    },
+    {
+      "id": 5,
+      "name": "Mechanical Keyboard",
+      "price": 65000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800"
+    },
+    {
+      "id": 6,
+      "name": "Smart Watch",
+      "price": 120000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800"
+    },
+    {
+      "id": 7,
+      "name": "Android Tablet",
+      "price": 280000,
+      "category": "Tablet",
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800"
+    },
+    {
+      "id": 8,
+      "name": "Bluetooth Speaker",
+      "price": 55000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800"
+    },
+    {
+      "id": 9,
+      "name": "MacBook Air",
+      "price": 1250000,
+      "category": "Laptop",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800"
+    },
+    {
+      "id": 10,
+      "name": "Dell Inspiron",
+      "price": 580000,
+      "category": "Laptop",
+      "image": "https://images.unsplash.com/photo-1593642532744-d377ab507dc8?w=800"
+    },
+    {
+      "id": 11,
+      "name": "Lenovo ThinkPad",
+      "price": 720000,
+      "category": "Laptop",
+      "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800"
+    },
+    {
+      "id": 12,
+      "name": "Asus Gaming Laptop",
+      "price": 980000,
+      "category": "Laptop",
+      "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=800"
+    },
+    {
+      "id": 13,
+      "name": "Acer Aspire 5",
+      "price": 520000,
+      "category": "Laptop",
+      "image": "https://images.unsplash.com/photo-1593642702749-b7d2a804fbcf?w=800"
+    },
+    {
+      "id": 14,
+      "name": "Microsoft Surface Laptop",
+      "price": 890000,
+      "category": "Laptop",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800"
+    },
+    {
+      "id": 15,
+      "name": "HP Pavilion",
+      "price": 610000,
+      "category": "Laptop",
+      "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800"
+    },
+    {
+      "id": 16,
+      "name": "iPhone 14",
+      "price": 690000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1592286927505-2fd0e6f7c7c4?w=800"
+    },
+    {
+      "id": 17,
+      "name": "iPhone 13",
+      "price": 560000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1603891128711-11b4b03bb138?w=800"
+    },
+    {
+      "id": 18,
+      "name": "Samsung Galaxy S24",
+      "price": 920000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=800"
+    },
+    {
+      "id": 19,
+      "name": "Google Pixel 8",
+      "price": 700000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800"
+    },
+    {
+      "id": 20,
+      "name": "OnePlus 12",
+      "price": 650000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800"
+    },
+    {
+      "id": 21,
+      "name": "Tecno Camon 30",
+      "price": 280000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800"
+    },
+    {
+      "id": 22,
+      "name": "Infinix Note 40",
+      "price": 240000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=800"
+    },
+    {
+      "id": 23,
+      "name": "Xiaomi Redmi Note",
+      "price": 220000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=800"
+    },
+    {
+      "id": 24,
+      "name": "Nokia Smartphone",
+      "price": 180000,
+      "category": "Phone",
+      "image": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=800"
+    },
+    {
+      "id": 25,
+      "name": "iPad Pro",
+      "price": 1100000,
+      "category": "Tablet",
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800"
+    },
+    {
+      "id": 26,
+      "name": "iPad Air",
+      "price": 780000,
+      "category": "Tablet",
+      "image": "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=800"
+    },
+    {
+      "id": 27,
+      "name": "Samsung Galaxy Tab",
+      "price": 520000,
+      "category": "Tablet",
+      "image": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=800"
+    },
+    {
+      "id": 28,
+      "name": "Lenovo Tab M10",
+      "price": 230000,
+      "category": "Tablet",
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800"
+    },
+    {
+      "id": 29,
+      "name": "Amazon Fire Tablet",
+      "price": 190000,
+      "category": "Tablet",
+      "image": "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=800"
+    },
+    {
+      "id": 30,
+      "name": "Huawei MatePad",
+      "price": 350000,
+      "category": "Tablet",
+      "image": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=800"
+    },
+    {
+      "id": 31,
+      "name": "Sony WH-1000XM5",
+      "price": 280000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+    },
+    {
+      "id": 32,
+      "name": "AirPods Pro",
+      "price": 230000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=800"
+    },
+    {
+      "id": 33,
+      "name": "AirPods 3",
+      "price": 180000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1588423771073-b8903fbb85b5?w=800"
+    },
+    {
+      "id": 34,
+      "name": "JBL Bluetooth Speaker",
+      "price": 95000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800"
+    },
+    {
+      "id": 35,
+      "name": "Anker Power Bank",
+      "price": 65000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1609592424824-0d3e9b2b3f91?w=800"
+    },
+    {
+      "id": 36,
+      "name": "USB-C Hub",
+      "price": 45000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=800"
+    },
+    {
+      "id": 37,
+      "name": "Wireless Mouse",
+      "price": 35000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800"
+    },
+    {
+      "id": 38,
+      "name": "Gaming Mouse",
+      "price": 55000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800"
+    },
+    {
+      "id": 39,
+      "name": "Gaming Keyboard",
+      "price": 85000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800"
+    },
+    {
+      "id": 40,
+      "name": "Laptop Stand",
+      "price": 40000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800"
+    },
+    {
+      "id": 41,
+      "name": "27-inch Monitor",
+      "price": 320000,
+      "category": "Monitor",
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800"
+    },
+    {
+      "id": 42,
+      "name": "Dell 24-inch Monitor",
+      "price": 240000,
+      "category": "Monitor",
+      "image": "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?w=800"
+    },
+    {
+      "id": 43,
+      "name": "Samsung Curved Monitor",
+      "price": 410000,
+      "category": "Monitor",
+      "image": "https://images.unsplash.com/photo-1616763355548-1b606f439f86?w=800"
+    },
+    {
+      "id": 44,
+      "name": "LG UltraWide Monitor",
+      "price": 560000,
+      "category": "Monitor",
+      "image": "https://images.unsplash.com/photo-1593642532400-2682810df593?w=800"
+    },
+    {
+      "id": 45,
+      "name": "Apple Studio Display",
+      "price": 1800000,
+      "category": "Monitor",
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800"
+    },
+    {
+      "id": 46,
+      "name": "Smart Watch Pro",
+      "price": 180000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800"
+    },
+    {
+      "id": 47,
+      "name": "Apple Watch Series 9",
+      "price": 480000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=800"
+    },
+    {
+      "id": 48,
+      "name": "Samsung Galaxy Watch",
+      "price": 350000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800"
+    },
+    {
+      "id": 49,
+      "name": "Webcam HD",
+      "price": 60000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800"
+    },
+    {
+      "id": 50,
+      "name": "USB Microphone",
+      "price": 90000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=800"
+    },
+    {
+      "id": 51,
+      "name": "Gaming Headset",
+      "price": 110000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1599669454699-248893623440?w=800"
+    },
+    {
+      "id": 52,
+      "name": "Portable SSD 1TB",
+      "price": 150000,
+      "category": "Storage",
+      "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=800"
+    },
+    {
+      "id": 53,
+      "name": "External Hard Drive 2TB",
+      "price": 120000,
+      "category": "Storage",
+      "image": "https://images.unsplash.com/photo-1531492746076-161ca9b7b9d8?w=800"
+    },
+    {
+      "id": 54,
+      "name": "USB Flash Drive 128GB",
+      "price": 30000,
+      "category": "Storage",
+      "image": "https://images.unsplash.com/photo-1624823183493-ed5832f48f5b?w=800"
+    },
+    {
+      "id": 55,
+      "name": "WiFi Router",
+      "price": 85000,
+      "category": "Networking",
+      "image": "https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=800"
+    },
+    {
+      "id": 56,
+      "name": "TP-Link WiFi Router",
+      "price": 65000,
+      "category": "Networking",
+      "image": "https://images.unsplash.com/photo-1647427060118-4911c9821b82?w=800"
+    },
+    {
+      "id": 57,
+      "name": "4G MiFi Router",
+      "price": 55000,
+      "category": "Networking",
+      "image": "https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=800"
+    },
+    {
+      "id": 58,
+      "name": "Power Adapter",
+      "price": 25000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=800"
+    },
+    {
+      "id": 59,
+      "name": "Laptop Cooling Pad",
+      "price": 45000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800"
+    },
+    {
+      "id": 60,
+      "name": "Gaming Controller",
+      "price": 95000,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1592840496694-26d035b52b48?w=800"
+    }
+  ]
+}
