@@ -12,7 +12,7 @@ if (localStorage.getItem("theme") === "dark") {
   themeBtn.textContent = "☀️";
 }
 
-let apiUrl = "/data/products.json";
+let apiUrl = "./public/data/products.json";
 
 let inputText = document.getElementById("inputText");
 let inputResult = document.getElementById("inputResult");
